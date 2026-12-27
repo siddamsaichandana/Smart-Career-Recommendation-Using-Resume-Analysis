@@ -1,0 +1,21 @@
+John Doe
+123 Main Street, San Francisco, CA
+john.doe@email.com | (123) 456-7890
+
+Summary:
+Highly experienced Software Engineer with a strong background in general software engineering. Seeking a Senior Frontend Engineer (React) role to build premium web applications. Over 5 years of experience delivering robust code.
+
+Skills:
+Programming Languages: JavaScript, HTML5, CSS3, Python, SQL
+Frameworks & Libraries: React, Node.js, Express, Django
+Tools: Git, PostgreSQL, VS Code, Slack
+
+Experience:
+Software Engineer at InnovateTech (2022 - Present)
+- Developed and maintained multiple customer-facing websites.
+- Wrote clean JavaScript and built server modules with Python and Django.
+- Collaborated with design teams to translate wireframes into responsive pages.
+
+Junior Developer at WebCo (2020 - 2022)
+- Programmed user interfaces using HTML, CSS, and basic JavaScript.
+- Assisted backend team in maintaining PostgreSQL schemas and database queries.
